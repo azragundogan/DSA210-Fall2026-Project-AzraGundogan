@@ -1,0 +1,10 @@
+Year,Category,Yes,Known,Uncertain,N/A,Rate (%),Minimum rate (%),Maximum rate (%)
+2024,delegation,24,72,13,0,33.33,28.24,43.53
+2024,critical,8,84,1,0,9.52,9.41,10.59
+2024,later_delegation,17,45,10,30,37.78,30.91,49.09
+2025,delegation,17,81,7,0,20.99,19.32,27.27
+2025,critical,12,83,4,1,14.46,13.79,18.39
+2025,later_delegation,14,55,5,28,25.45,23.33,31.67
+2026,delegation,7,67,7,0,10.45,9.46,18.92
+2026,critical,5,69,5,0,7.25,6.76,13.51
+2026,later_delegation,7,46,2,26,15.22,14.58,18.75

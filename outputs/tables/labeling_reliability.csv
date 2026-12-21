@@ -1,0 +1,9 @@
+Category,Comparable pairs,Uncertain pairs,N/A pairs,Agreement (%),Cohen's Kappa
+eligible,23,2,0,78.26,0.311
+learning,23,2,0,56.52,0.102
+verification,24,1,0,50.0,0.077
+guided,23,2,0,73.91,0.465
+direct_answer,23,2,0,73.91,0.092
+delegation,21,4,0,76.19,0.493
+critical,24,1,0,70.83,0.192
+later_delegation,14,2,9,64.29,0.255
