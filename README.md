@@ -1,8 +1,65 @@
-# Am I Becoming More Reliant on AI?
+<h1 align="center">
+  Am I Becoming More Reliant on AI?
+</h1>
 
-### A Personal Longitudinal Study of Search and Problem-Solving Behavior
+<p align="center">
+  <strong>
+  A Personal Longitudinal Study of Search and Problem-Solving Behavior
+  </strong>
+</p>
 
-**Azra Gündoğan | DSA210 – Introduction to Data Science | Fall 2026**
+<p align="center">
+  Azra Gündoğan · Sabancı University<br>
+  DSA210 – Introduction to Data Science · Fall 2026
+</p>
+
+<p align="center">
+  <a href="#2-research-questions">Research Questions</a> ·
+  <a href="#4-data-preparation">Methodology</a> ·
+  <a href="#6-exploratory-data-analysis">Findings</a> ·
+  <a href="#8-machine-learning">Machine Learning</a> ·
+  <a href="#12-reproducibility">Reproducibility</a>
+</p>
+
+---
+
+## Findings at a Glance
+
+![Project overview](outputs/figures/project_overview.png)
+
+| 4,344 | +124.4% | −22.89 pp |
+|:---:|:---:|:---:|
+| Constructed ChatGPT sessions | Annual session volume growth | Observed delegation rate change |
+
+> **More AI use does not necessarily mean more task delegation.**
+>
+> Between 2024 and 2026, recorded ChatGPT session volume increased substantially,
+> while the observed delegation rate among known research labels declined.
+> This finding remains conditional on labeling reliability and data coverage.
+
+| Research highlight | Result |
+|---|---|
+| Study period | 2024–2026 |
+| User messages | 19,322 |
+| Behavioral sample | 300 sessions |
+| Independent labeling validation | 30 additional sessions |
+| Machine learning Macro F1 | 0.628 vs. 0.453 baseline |
+| Original hypothesis tests | No statistically significant results |
+
+## Explore the Project
+
+| Component | Resource |
+|---|---|
+| Research design | [Research plan](research_plan.md) |
+| Data collection | [Browser data audit](browser_data_audit.md) |
+| Behavioral definitions | [Labeling codebook](labeling_codebook.md) |
+| Browser preprocessing | [Cleaning notebook](02_browser_cleaning.ipynb) |
+| ChatGPT preprocessing | [Session construction](notebooks/03_chatgpt_cleaning.ipynb) |
+| Statistical analysis | [Analysis notebook](notebooks/04_statistical_analysis.ipynb) |
+| Machine learning | [Modeling notebook](notebooks/05_machine_learning.ipynb) |
+| Published results | [Figures](outputs/figures/) · [Tables](outputs/tables/) |
+
+---
 
 ## 1. Project Overview
 
@@ -324,7 +381,7 @@ remains conditional on the available data and labeling methodology.
 | notebooks/04_statistical_analysis.ipynb | EDA, validation, sensitivity and hypothesis testing |
 | notebooks/05_machine_learning.ipynb | Training, evaluation and uncertainty analysis |
 | src/ | Supporting code |
-| outputs/figures/ | Seven aggregated figures |
+| outputs/figures/ | Seven analysis figures and one project overview |
 | outputs/tables/ | Seventeen aggregated result tables |
 
 ## 12. Reproducibility
